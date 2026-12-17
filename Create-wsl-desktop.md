@@ -1,6 +1,8 @@
 # 1. Create a WSL Image with a GUI Desktop
 <br>
 
+**Needs review** due to WSL 3.0
+
 >
 > ⚠️ **WARNING**  
 > This procedure was originally designed for **Windows 11 22H2**(and likely early **23H2** builds). Starting with **Windows 11 25H2**, additional compatibility steps are required and are documented below.
